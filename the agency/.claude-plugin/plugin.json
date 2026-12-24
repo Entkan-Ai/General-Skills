@@ -1,0 +1,20 @@
+{
+  "name": "the-agency",
+  "version": "0.1.0",
+  "description": "284 specialist AI agents across 18 divisions, from engineering and design to marketing, sales, security and finance, plus a skill that picks the right specialist or runs a full team.",
+  "author": {
+    "name": "AgentLand Contributors",
+    "url": "https://github.com/msitarzewski/agency-agents"
+  },
+  "homepage": "https://github.com/msitarzewski/agency-agents",
+  "repository": "https://github.com/msitarzewski/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "agency",
+    "engineering",
+    "design",
+    "marketing",
+    "orchestration"
+  ]
+}
