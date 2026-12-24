@@ -1,0 +1,175 @@
+{
+  "_note": "Team rosters for the scenario runbooks. Each agents[] entry is an agent name in this plugin; prefix it with \"the-agency:\" to launch it.",
+  "runbooks": [
+    {
+      "slug": "startup-mvp",
+      "title": "Startup MVP Build",
+      "mode": "NEXUS-Sprint",
+      "duration": "4-6 weeks",
+      "summary": "Idea to live product with real users, fast — without skipping QA.",
+      "doc": "strategy/runbooks/scenario-startup-mvp.md",
+      "roster": [
+        {
+          "group": "Core Team",
+          "activation": "always",
+          "agents": [
+            "agents-orchestrator",
+            "senior-project-manager",
+            "sprint-prioritizer",
+            "ux-architect",
+            "frontend-developer",
+            "backend-architect",
+            "devops-automator",
+            "evidence-collector",
+            "reality-checker"
+          ]
+        },
+        {
+          "group": "Growth Team",
+          "activation": "week 3+",
+          "agents": [
+            "growth-hacker",
+            "content-creator",
+            "social-media-strategist"
+          ]
+        },
+        {
+          "group": "Support Team",
+          "activation": "as needed",
+          "agents": [
+            "brand-guardian",
+            "analytics-reporter",
+            "rapid-prototyper",
+            "ai-engineer",
+            "performance-benchmarker",
+            "infrastructure-maintainer"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-feature",
+      "title": "Enterprise Feature Development",
+      "mode": "NEXUS-Sprint",
+      "duration": "6-12 weeks",
+      "summary": "Ship a major feature into an existing enterprise product with non-negotiable compliance, security, and quality gates, and multi-stakeholder alignment.",
+      "doc": "strategy/runbooks/scenario-enterprise-feature.md",
+      "roster": [
+        {
+          "group": "Core Team",
+          "activation": "always",
+          "agents": [
+            "agents-orchestrator",
+            "project-shepherd",
+            "senior-project-manager",
+            "sprint-prioritizer",
+            "ux-architect",
+            "ux-researcher",
+            "ui-designer",
+            "frontend-developer",
+            "backend-architect",
+            "senior-developer",
+            "devops-automator",
+            "evidence-collector",
+            "api-tester",
+            "reality-checker",
+            "performance-benchmarker"
+          ]
+        },
+        {
+          "group": "Compliance & Governance",
+          "activation": "as needed",
+          "agents": [
+            "legal-compliance-checker",
+            "brand-guardian",
+            "finance-tracker",
+            "executive-summary-generator"
+          ]
+        },
+        {
+          "group": "Quality Assurance",
+          "activation": "as needed",
+          "agents": [
+            "test-results-analyzer",
+            "workflow-optimizer",
+            "experiment-tracker"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "marketing-campaign",
+      "title": "Multi-Channel Marketing Campaign",
+      "mode": "NEXUS-Sprint",
+      "duration": "2-4 weeks",
+      "summary": "Launch a coordinated, brand-consistent campaign across channels that drives measurable acquisition and engagement.",
+      "doc": "strategy/runbooks/scenario-marketing-campaign.md",
+      "roster": [
+        {
+          "group": "Campaign Core",
+          "activation": "always",
+          "agents": [
+            "social-media-strategist",
+            "content-creator",
+            "growth-hacker",
+            "brand-guardian",
+            "analytics-reporter"
+          ]
+        },
+        {
+          "group": "Platform Specialists",
+          "activation": "as needed",
+          "agents": [
+            "twitter-engager",
+            "tiktok-strategist",
+            "instagram-curator",
+            "reddit-community-builder",
+            "app-store-optimizer"
+          ]
+        },
+        {
+          "group": "Support",
+          "activation": "as needed",
+          "agents": [
+            "trend-researcher",
+            "experiment-tracker",
+            "executive-summary-generator",
+            "legal-compliance-checker"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "incident-response",
+      "title": "Incident Response",
+      "mode": "NEXUS-Micro",
+      "duration": "Minutes to hours",
+      "summary": "Detection through post-mortem for a production incident — fast response without cutting corners.",
+      "doc": "strategy/runbooks/scenario-incident-response.md",
+      "roster": [
+        {
+          "group": "P0 Critical Response",
+          "activation": "always",
+          "agents": [
+            "infrastructure-maintainer",
+            "devops-automator",
+            "backend-architect",
+            "frontend-developer",
+            "support-responder",
+            "executive-summary-generator"
+          ]
+        },
+        {
+          "group": "Verification & Post-Mortem",
+          "activation": "post-fix",
+          "agents": [
+            "evidence-collector",
+            "api-tester",
+            "workflow-optimizer",
+            "sprint-prioritizer"
+          ]
+        }
+      ]
+    }
+  ]
+}
